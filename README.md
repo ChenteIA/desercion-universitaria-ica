@@ -1,5 +1,8 @@
 # Predicción del riesgo de deserción universitaria en la región Ica
 
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ChenteIA/desercion-universitaria-ica/blob/main/reproducir_en_colab.ipynb)
+[![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-blue.svg)](LICENSE)
+
 Código fuente de la tesis **"Predicción del riesgo de deserción universitaria mediante *Random Forest* y datos socioeconómicos de la Encuesta Nacional de Hogares en la región Ica, 2024"**, presentada para optar el título profesional de Licenciado en Matemática e Informática en la Universidad Nacional San Luis Gonzaga (Ica, Perú).
 
 Autor: Vicente Jesús Enrique Celis Arias.
@@ -29,9 +32,16 @@ datos/
   procesados/
     variables_seleccionadas.json variables candidatas y seleccionadas
 requirements.txt                 versiones exactas de las bibliotecas
+reproducir_en_colab.ipynb        ejecución completa en Google Colab
 ```
 
 ## Cómo reproducir
+
+### En Google Colab (sin instalar nada)
+
+La forma más sencilla es el cuaderno [`reproducir_en_colab.ipynb`](reproducir_en_colab.ipynb): pulse el botón **Open in Colab** de arriba, suba los microdatos de la ENAHO 2024 a su Google Drive y ejecute las celdas en orden. Funciona con la versión gratuita de Colab, sin GPU, y guarda los resultados en su Drive.
+
+### En una computadora propia
 
 1. Instalar las dependencias (Python 3.12 o superior):
 
