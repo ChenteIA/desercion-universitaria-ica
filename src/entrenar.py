@@ -15,8 +15,8 @@ from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from xgboost import XGBClassifier
 
 BASE_DIR = Path(__file__).parent.parent
-DATASET_PATH = BASE_DIR.parent / "05-Datos" / "procesados" / "enaho_desercion_nacional.csv"
-VARIABLES_PATH = BASE_DIR.parent / "05-Datos" / "procesados" / "variables_seleccionadas.json"
+DATASET_PATH = BASE_DIR / "datos" / "procesados" / "enaho_desercion_nacional.csv"
+VARIABLES_PATH = BASE_DIR / "datos" / "procesados" / "variables_seleccionadas.json"
 MODELOS_DIR = BASE_DIR / "modelos"
 
 RANDOM_STATE = 42

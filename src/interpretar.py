@@ -11,9 +11,9 @@ from entrenar import CATEGORICAS
 
 BASE_DIR = Path(__file__).parent.parent
 MODELOS_DIR = BASE_DIR / "modelos"
-DATASET_PATH = BASE_DIR.parent / "05-Datos" / "procesados" / "enaho_desercion_nacional.csv"
-VARIABLES_PATH = BASE_DIR.parent / "05-Datos" / "procesados" / "variables_seleccionadas.json"
-FIGURAS_DIR = BASE_DIR.parent / "08-Resultados" / "Figuras" / "productivo"
+DATASET_PATH = BASE_DIR / "datos" / "procesados" / "enaho_desercion_nacional.csv"
+VARIABLES_PATH = BASE_DIR / "datos" / "procesados" / "variables_seleccionadas.json"
+FIGURAS_DIR = BASE_DIR / "resultados" / "figuras"
 
 COLUMNAS_IDENTIFICATORIAS = ["CONGLOME", "VIVIENDA", "HOGAR", "CODPERSO"]
 
@@ -68,7 +68,7 @@ def interpretar() -> None:
         anonimizar_caso(fila, COLUMNAS_IDENTIFICATORIAS).to_dict()
         for _, fila in casos_riesgo.iterrows()
     ]
-    with open(FIGURAS_DIR.parent.parent / "Tablas" / "productivo" / "casos_riesgo_ica.json",
+    with open(FIGURAS_DIR.parent.parent / "tablas" / "casos_riesgo_ica.json",
               "w", encoding="utf-8") as f:
         json.dump(casos_anonimizados, f, ensure_ascii=False, indent=2, default=str)
 

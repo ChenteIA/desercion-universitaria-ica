@@ -17,8 +17,8 @@ BASE = Path(__file__).parent.parent
 sys.path.insert(0, str(BASE / "src"))
 from entrenar import CATEGORICAS, construir_pipeline, separar_ica  # noqa: E402
 
-DATASET = BASE.parent / "05-Datos" / "procesados" / "enaho_desercion_nacional.csv"
-VARIABLES = BASE.parent / "05-Datos" / "procesados" / "variables_seleccionadas.json"
+DATASET = BASE / "datos" / "procesados" / "enaho_desercion_nacional.csv"
+VARIABLES = BASE / "datos" / "procesados" / "variables_seleccionadas.json"
 RANDOM_STATE = 42
 MEJORES_RF = dict(n_estimators=500, min_samples_leaf=10, max_depth=10)
 

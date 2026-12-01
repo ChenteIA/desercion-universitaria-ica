@@ -14,13 +14,13 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-TESIS = Path(__file__).parent.parent.parent
-CSV = TESIS / "05-Datos" / "procesados" / "enaho_desercion_nacional.csv"
-MOD300 = (TESIS / "05-Datos" / ".crudos-INEI" / "ENAHO-2024" / "data ENAHO"
+RAIZ = Path(__file__).parent.parent
+CSV = RAIZ / "datos" / "procesados" / "enaho_desercion_nacional.csv"
+MOD300 = (RAIZ / "datos" / "crudos" / "ENAHO-2024" / "data ENAHO"
           / "Condiciones de Vida y Pobreza - ENAHO" / "2024" / "Anual - (Ene-Dic)"
           / "966-Modulo03" / "966-Modulo03" / "Enaho01A-2024-300.csv")
-TABLAS = TESIS / "08-Resultados" / "Tablas" / "productivo"
-FIGURAS = TESIS / "08-Resultados" / "Figuras" / "productivo"
+TABLAS = RAIZ / "resultados" / "tablas"
+FIGURAS = RAIZ / "resultados" / "figuras"
 
 LLAVE = ["CONGLOME", "VIVIENDA", "HOGAR", "CODPERSO"]
 

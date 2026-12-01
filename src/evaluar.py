@@ -13,10 +13,10 @@ from entrenar import CATEGORICAS
 
 BASE_DIR = Path(__file__).parent.parent
 MODELOS_DIR = BASE_DIR / "modelos"
-DATASET_PATH = BASE_DIR.parent / "05-Datos" / "procesados" / "enaho_desercion_nacional.csv"
-VARIABLES_PATH = BASE_DIR.parent / "05-Datos" / "procesados" / "variables_seleccionadas.json"
-TABLAS_DIR = BASE_DIR.parent / "08-Resultados" / "Tablas" / "productivo"
-FIGURAS_DIR = BASE_DIR.parent / "08-Resultados" / "Figuras" / "productivo"
+DATASET_PATH = BASE_DIR / "datos" / "procesados" / "enaho_desercion_nacional.csv"
+VARIABLES_PATH = BASE_DIR / "datos" / "procesados" / "variables_seleccionadas.json"
+TABLAS_DIR = BASE_DIR / "resultados" / "tablas"
+FIGURAS_DIR = BASE_DIR / "resultados" / "figuras"
 UMBRALES_PATH = MODELOS_DIR / "umbrales.json"
 
 RANDOM_STATE = 42

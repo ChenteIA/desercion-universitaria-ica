@@ -14,22 +14,21 @@ Entrena un modelo *Random Forest* con datos de alcance nacional de la Encuesta N
 ## Estructura
 
 ```
-05-Datos/
+src/                             tubería principal, un módulo por fase
+  consolidar.py                  integra los módulos de la ENAHO y construye la variable objetivo
+  seleccionar.py                 selección de variables
+  entrenar.py                    entrenamiento, búsqueda de hiperparámetros y calibración del umbral
+  evaluar.py                     métricas, intervalos de confianza y equidad
+  interpretar.py                 valores SHAP globales e individuales
+  sensibilidad.py                réplica con una definición alternativa de la clase negativa
+analisis/                        análisis complementarios del informe
+  salidas/                       resultados agregados en JSON
+tests/                           pruebas automatizadas de cada módulo
+datos/
   README.md                      cómo obtener los microdatos (no se redistribuyen)
   procesados/
     variables_seleccionadas.json variables candidatas y seleccionadas
-06-Componente1-Desercion/
-  src/                           tubería principal, un módulo por fase
-    consolidar.py                integra los módulos de la ENAHO y construye la variable objetivo
-    seleccionar.py               selección de variables
-    entrenar.py                  entrenamiento, búsqueda de hiperparámetros y calibración del umbral
-    evaluar.py                   métricas, intervalos de confianza y equidad
-    interpretar.py               valores SHAP globales e individuales
-    sensibilidad.py              réplica con una definición alternativa de la clase negativa
-  tests/                         pruebas automatizadas de cada módulo
-  analisis/                      análisis complementarios del informe
-    salidas/                     resultados agregados en JSON
-  requirements.txt               versiones exactas de las bibliotecas
+requirements.txt                 versiones exactas de las bibliotecas
 ```
 
 ## Cómo reproducir
@@ -37,12 +36,12 @@ Entrena un modelo *Random Forest* con datos de alcance nacional de la Encuesta N
 1. Instalar las dependencias (Python 3.12 o superior):
 
    ```
-   pip install -r 06-Componente1-Desercion/requirements.txt
+   pip install -r requirements.txt
    ```
 
-2. Descargar los microdatos de la ENAHO 2024 y ubicarlos como indica [`05-Datos/README.md`](05-Datos/README.md).
+2. Descargar los microdatos de la ENAHO 2024 y ubicarlos como indica [`datos/README.md`](datos/README.md).
 
-3. Ejecutar la tubería, en este orden, desde `06-Componente1-Desercion/`:
+3. Ejecutar la tubería, en este orden, desde la raíz del repositorio:
 
    ```
    python src/consolidar.py
@@ -53,7 +52,7 @@ Entrena un modelo *Random Forest* con datos de alcance nacional de la Encuesta N
    python src/sensibilidad.py
    ```
 
-   Los modelos se guardan en `06-Componente1-Desercion/modelos/` y las tablas y figuras en `08-Resultados/`. Ambas carpetas se generan localmente y no se versionan.
+   Los modelos se guardan en `modelos/` y las tablas y figuras en `resultados/`. Ambas carpetas se generan localmente y no se versionan.
 
 4. Los análisis complementarios se ejecutan de forma independiente, una vez entrenados los modelos. Por ejemplo:
 
@@ -65,7 +64,6 @@ Entrena un modelo *Random Forest* con datos de alcance nacional de la Encuesta N
 Las pruebas no requieren los microdatos:
 
 ```
-cd 06-Componente1-Desercion
 pytest
 ```
 

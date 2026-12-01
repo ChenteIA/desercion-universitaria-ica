@@ -23,9 +23,9 @@ sys.path.insert(0, str(BASE / "src"))
 from entrenar import CATEGORICAS  # noqa: E402
 
 MODELOS = BASE / "modelos"
-DATASET = BASE.parent / "05-Datos" / "procesados" / "enaho_desercion_nacional.csv"
-VARIABLES = BASE.parent / "05-Datos" / "procesados" / "variables_seleccionadas.json"
-FIGURAS = BASE.parent / "08-Resultados" / "Figuras" / "productivo"
+DATASET = BASE / "datos" / "procesados" / "enaho_desercion_nacional.csv"
+VARIABLES = BASE / "datos" / "procesados" / "variables_seleccionadas.json"
+FIGURAS = BASE / "resultados" / "figuras"
 
 df = pd.read_csv(DATASET)
 df["es_ica"] = df["es_ica"].astype(bool)

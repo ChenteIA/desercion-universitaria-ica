@@ -13,12 +13,12 @@ import numpy as np
 import pandas as pd
 from sklearn.inspection import PartialDependenceDisplay
 
-TESIS = Path(__file__).parent.parent.parent
+RAIZ = Path(__file__).parent.parent
 REPO = Path(__file__).parent.parent
-CSV = TESIS / "05-Datos" / "procesados" / "enaho_desercion_nacional.csv"
-VARS = TESIS / "05-Datos" / "procesados" / "variables_seleccionadas.json"
-TABLAS = TESIS / "08-Resultados" / "Tablas" / "productivo"
-FIGURAS = TESIS / "08-Resultados" / "Figuras" / "productivo"
+CSV = RAIZ / "datos" / "procesados" / "enaho_desercion_nacional.csv"
+VARS = RAIZ / "datos" / "procesados" / "variables_seleccionadas.json"
+TABLAS = RAIZ / "resultados" / "tablas"
+FIGURAS = RAIZ / "resultados" / "figuras"
 
 
 def cargar():

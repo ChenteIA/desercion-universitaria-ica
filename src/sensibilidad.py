@@ -11,7 +11,7 @@ from sklearn.metrics import recall_score, roc_auc_score
 AUC_ROC_MINIMO = 0.80
 RECALL_MINIMO = 0.75
 
-TABLAS_DIR = Path(__file__).parent.parent.parent / "08-Resultados" / "Tablas" / "productivo"
+TABLAS_DIR = Path(__file__).parent.parent / "resultados" / "tablas"
 UMBRALES_SENSIBILIDAD_PATH = MODELOS_DIR / "sensibilidad_umbrales.json"
 
 

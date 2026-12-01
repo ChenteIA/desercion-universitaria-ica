@@ -19,14 +19,14 @@ import pandas as pd
 from sklearn.metrics import (average_precision_score, precision_recall_curve,
                                roc_auc_score, roc_curve)
 
-TESIS = Path(__file__).parent.parent.parent
+RAIZ = Path(__file__).parent.parent
 REPO = Path(__file__).parent.parent
 sys.path.insert(0, str(REPO / "src"))
 from entrenar import CATEGORICAS  # noqa: E402
 
-CSV = TESIS / "05-Datos" / "procesados" / "enaho_desercion_nacional.csv"
-VARS = TESIS / "05-Datos" / "procesados" / "variables_seleccionadas.json"
-FIGURAS = TESIS / "08-Resultados" / "Figuras" / "productivo"
+CSV = RAIZ / "datos" / "procesados" / "enaho_desercion_nacional.csv"
+VARS = RAIZ / "datos" / "procesados" / "variables_seleccionadas.json"
+FIGURAS = RAIZ / "resultados" / "figuras"
 
 MODELOS = {
     "rf": ("Random Forest", "tab:blue", "-"),

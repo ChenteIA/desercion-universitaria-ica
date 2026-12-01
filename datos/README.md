@@ -16,10 +16,10 @@ Encuesta Nacional de Hogares sobre Condiciones de Vida y Pobreza (ENAHO), año 2
 
 ## Dónde ubicarlos
 
-`src/consolidar.py` espera esta estructura dentro de `05-Datos/`:
+`src/consolidar.py` espera esta estructura dentro de `datos/`:
 
 ```
-05-Datos/.crudos-INEI/ENAHO-2024/data ENAHO/Condiciones de Vida y Pobreza - ENAHO/2024/Anual - (Ene-Dic)/
+datos/crudos/ENAHO-2024/data ENAHO/Condiciones de Vida y Pobreza - ENAHO/2024/Anual - (Ene-Dic)/
   966-Modulo01/966-Modulo01/Enaho01-2024-100.csv
   966-Modulo02/966-Modulo02/Enaho01-2024-200.csv
   966-Modulo03/966-Modulo03/Enaho01A-2024-300.csv
@@ -31,7 +31,7 @@ Si los archivos quedan en otra ubicación, basta ajustar la constante `BASE_ENAH
 
 ## Qué se genera
 
-Al ejecutar `src/consolidar.py` se crean en `05-Datos/procesados/`:
+Al ejecutar `src/consolidar.py` se crean en `datos/procesados/`:
 
 - `enaho_desercion_nacional.csv`: base consolidada de la población de estudio.
 - `enaho_desercion_nacional_sensibilidad.csv`: variante que incorpora a los egresados en la clase negativa.

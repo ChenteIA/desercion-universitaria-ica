@@ -8,7 +8,7 @@ from pathlib import Path
 import pandas as pd
 
 BASE = Path(__file__).parent.parent
-DATASET = BASE.parent / "05-Datos" / "procesados" / "enaho_desercion_nacional.csv"
+DATASET = BASE / "datos" / "procesados" / "enaho_desercion_nacional.csv"
 
 df = pd.read_csv(DATASET)
 df["es_ica"] = df["es_ica"].astype(bool)

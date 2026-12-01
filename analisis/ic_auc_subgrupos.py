@@ -22,8 +22,8 @@ sys.path.insert(0, str(BASE_DIR / "src"))
 from entrenar import CATEGORICAS
 
 MODELOS_DIR = BASE_DIR / "modelos"
-DATASET_PATH = BASE_DIR.parent / "05-Datos" / "procesados" / "enaho_desercion_nacional.csv"
-VARIABLES_PATH = BASE_DIR.parent / "05-Datos" / "procesados" / "variables_seleccionadas.json"
+DATASET_PATH = BASE_DIR / "datos" / "procesados" / "enaho_desercion_nacional.csv"
+VARIABLES_PATH = BASE_DIR / "datos" / "procesados" / "variables_seleccionadas.json"
 OUT_DIR = BASE_DIR / "analisis" / "salidas"
 OUT_DIR.mkdir(exist_ok=True)
 

@@ -13,7 +13,7 @@ import numpy as np
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 from sklearn.metrics import auc, roc_curve
 
-SALIDA = Path(__file__).parent.parent.parent / "08-Resultados" / "Figuras" / "ilustrativas"
+SALIDA = Path(__file__).parent.parent / "resultados" / "figuras" / "ilustrativas"
 SEMILLA = 42
 
 

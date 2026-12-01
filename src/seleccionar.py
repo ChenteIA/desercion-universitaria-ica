@@ -3,9 +3,9 @@ import pandas as pd
 from pathlib import Path
 from sklearn.ensemble import RandomForestClassifier
 
-DATASET_PATH = (Path(__file__).parent.parent.parent / "05-Datos" / "procesados"
+DATASET_PATH = (Path(__file__).parent.parent / "datos" / "procesados"
                  / "enaho_desercion_nacional.csv")
-OUTPUT_PATH = (Path(__file__).parent.parent.parent / "05-Datos" / "procesados"
+OUTPUT_PATH = (Path(__file__).parent.parent / "datos" / "procesados"
                / "variables_seleccionadas.json")
 
 RANDOM_STATE = 42

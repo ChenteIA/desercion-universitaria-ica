@@ -19,9 +19,9 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-TESIS = Path(__file__).parent.parent.parent
-CSV = TESIS / "05-Datos" / "procesados" / "enaho_desercion_nacional.csv"
-FIGURAS = TESIS / "08-Resultados" / "Figuras" / "productivo"
+RAIZ = Path(__file__).parent.parent
+CSV = RAIZ / "datos" / "procesados" / "enaho_desercion_nacional.csv"
+FIGURAS = RAIZ / "resultados" / "figuras"
 
 # Subconjunto de variables de naturaleza numerica u ordinal entre las 19
 # seleccionadas (excluye las estrictamente nominales: sexo, estado civil,

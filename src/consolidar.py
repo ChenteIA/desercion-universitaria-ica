@@ -1,7 +1,7 @@
 import pandas as pd
 from pathlib import Path
 
-BASE_ENAHO = (Path(__file__).parent.parent.parent / "05-Datos" / ".crudos-INEI" / "ENAHO-2024"
+BASE_ENAHO = (Path(__file__).parent.parent / "datos" / "crudos" / "ENAHO-2024"
               / "data ENAHO" / "Condiciones de Vida y Pobreza - ENAHO" / "2024" / "Anual - (Ene-Dic)")
 
 MOD100 = BASE_ENAHO / "966-Modulo01" / "966-Modulo01" / "Enaho01-2024-100.csv"
@@ -10,9 +10,9 @@ MOD300 = BASE_ENAHO / "966-Modulo03" / "966-Modulo03" / "Enaho01A-2024-300.csv"
 MOD500 = BASE_ENAHO / "966-Modulo05" / "966-Modulo05" / "Enaho01a-2024-500.csv"
 SUMARIA = BASE_ENAHO / "966-Modulo34" / "966-Modulo34" / "Sumaria-2024.csv"
 
-OUTPUT_PATH = (Path(__file__).parent.parent.parent / "05-Datos" / "procesados"
+OUTPUT_PATH = (Path(__file__).parent.parent / "datos" / "procesados"
                / "enaho_desercion_nacional.csv")
-OUTPUT_PATH_SENSIBILIDAD = (Path(__file__).parent.parent.parent / "05-Datos" / "procesados"
+OUTPUT_PATH_SENSIBILIDAD = (Path(__file__).parent.parent / "datos" / "procesados"
                              / "enaho_desercion_nacional_sensibilidad.csv")
 
 LLAVE_HOGAR = ["CONGLOME", "VIVIENDA", "HOGAR"]
