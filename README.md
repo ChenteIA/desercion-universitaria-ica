@@ -39,7 +39,7 @@ reproducir_en_colab.ipynb        ejecución completa en Google Colab
 
 ### En Google Colab (sin instalar nada)
 
-La forma más sencilla es el cuaderno [`reproducir_en_colab.ipynb`](reproducir_en_colab.ipynb): pulse el botón **Open in Colab** de arriba, suba los microdatos de la ENAHO 2024 a su Google Drive y ejecute las celdas en orden. Funciona con la versión gratuita de Colab, sin GPU, y guarda los resultados en su Drive.
+La forma más sencilla es el cuaderno [`reproducir_en_colab.ipynb`](reproducir_en_colab.ipynb): pulse el botón **Open in Colab** de arriba y ejecute las celdas en orden. El cuaderno descarga por sí mismo los microdatos de la ENAHO 2024 desde el portal oficial del INEI, de modo que no hace falta bajarlos ni subirlos a mano. Funciona con la versión gratuita de Colab, sin GPU, y puede guardar los resultados en su Google Drive.
 
 ### En una computadora propia
 

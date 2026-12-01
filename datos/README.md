@@ -2,6 +2,8 @@
 
 Los microdatos no se incluyen en este repositorio. Son públicos y gratuitos, y se descargan del portal de microdatos del Instituto Nacional de Estadística e Informática (INEI): <https://proyectos.inei.gob.pe/microdatos/>.
 
+En Google Colab no hace falta descargarlos a mano: el cuaderno [`reproducir_en_colab.ipynb`](../reproducir_en_colab.ipynb) los obtiene del INEI automáticamente. Para trabajar en una computadora propia, cada módulo también se descarga directamente con su enlace: `https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/966-ModuloNN.zip`, donde `NN` es el número de módulo de la tabla siguiente (966 es el código del INEI para la ENAHO 2024 anual).
+
 ## Qué descargar
 
 Encuesta Nacional de Hogares sobre Condiciones de Vida y Pobreza (ENAHO), año 2024, periodo anual (enero a diciembre), en formato CSV:
