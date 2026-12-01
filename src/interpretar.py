@@ -14,6 +14,7 @@ MODELOS_DIR = BASE_DIR / "modelos"
 DATASET_PATH = BASE_DIR / "datos" / "procesados" / "enaho_desercion_nacional.csv"
 VARIABLES_PATH = BASE_DIR / "datos" / "procesados" / "variables_seleccionadas.json"
 FIGURAS_DIR = BASE_DIR / "resultados" / "figuras"
+TABLAS_DIR = BASE_DIR / "resultados" / "tablas"
 
 COLUMNAS_IDENTIFICATORIAS = ["CONGLOME", "VIVIENDA", "HOGAR", "CODPERSO"]
 
@@ -68,8 +69,8 @@ def interpretar() -> None:
         anonimizar_caso(fila, COLUMNAS_IDENTIFICATORIAS).to_dict()
         for _, fila in casos_riesgo.iterrows()
     ]
-    with open(FIGURAS_DIR.parent.parent / "tablas" / "casos_riesgo_ica.json",
-              "w", encoding="utf-8") as f:
+    TABLAS_DIR.mkdir(parents=True, exist_ok=True)
+    with open(TABLAS_DIR / "casos_riesgo_ica.json", "w", encoding="utf-8") as f:
         json.dump(casos_anonimizados, f, ensure_ascii=False, indent=2, default=str)
 
     print(f"SHAP global guardado. {len(casos_anonimizados)} casos ilustrativos anonimizados.")
